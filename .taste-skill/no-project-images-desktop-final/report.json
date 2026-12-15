@@ -1,0 +1,1241 @@
+{
+ "url": "http://127.0.0.1:4174/",
+ "at": "2026-10-27T11:19:50.457Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.94,
+    0.57,
+    0.85,
+    0.65,
+    0.56,
+    1,
+    0.72,
+    0.52,
+    0.7,
+    0.73,
+    0.41,
+    0.69
+   ],
+   "motion": {
+    "elements": 27,
+    "css": 10,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 10397,
+     "screens": 11.6,
+     "words": 638,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "retro-img.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "NOEL ABRAHAM",
+     "words": 2,
+     "chars": 12,
+     "lines": 2,
+     "size": 248,
+     "vw": 17.2,
+     "font": "Barlow Condensed",
+     "weight": 700,
+     "tracking": -0.04,
+     "leading": 0.76,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.62,
+     "top": 305,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "NOEL ABRAHAM",
+     "words": 2,
+     "lines": 2,
+     "size": 248,
+     "font": "Barlow Condensed"
+    },
+    "headings": [
+     {
+      "text": "NOEL ABRAHAM",
+      "words": 2,
+      "chars": 12,
+      "lines": 2,
+      "size": 248,
+      "vw": 17.2,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.76,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.62,
+      "top": 305,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Security in production",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 1044,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "45,000+",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 172.8,
+      "vw": 12,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 1374,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "11",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 172.8,
+      "vw": 12,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 1374,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "120+",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 172.8,
+      "vw": 12,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 1705,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "25",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 172.8,
+      "vw": 12,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 1705,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Selected security work",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2269,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "SIEM Log Monitoring Lab",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 2760,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Self-Hosted Mesh VPN Exit Node",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 3064,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Cloud Security Compliance Dashboard",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 3448,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "LearnCyber",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 3857,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "GAIL India Fleet App",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 4187,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Agartala Property Tax Platform",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 4492,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Engineering-led security",
+      "words": 2,
+      "chars": 24,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 5444,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Experience",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 6173,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Education and credentials",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 7182,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "MSc Cybersecurity",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 7508,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "BTech Computer Science",
+      "words": 3,
+      "chars": 22,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 7508,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Google Cybersecurity Professional Certificate",
+      "words": 4,
+      "chars": 45,
+      "lines": 2,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 7933,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Certified Ethical Hacker – Pearson",
+      "words": 5,
+      "chars": 34,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8140,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Oracle Cloud Infrastructure Foundations",
+      "words": 4,
+      "chars": 39,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8264,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Splunk Core – Splunk Technology",
+      "words": 5,
+      "chars": 31,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8387,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Python Full Stack Development – QSpiders",
+      "words": 6,
+      "chars": 40,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8511,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Introduction to Cybersecurity – Cisco",
+      "words": 5,
+      "chars": 37,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8635,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Let’s secure what matters",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 172.8,
+      "vw": 12,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.54,
+      "top": 9058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "noeljabraham2023@gmail.com",
+      "words": 1,
+      "chars": 26,
+      "lines": 1,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Barlow",
+      "weight": 500,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.4,
+      "top": 9509,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "NOEL ABRAHAM",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 240,
+      "vw": 16.7,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.72,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 10148,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 27,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 7,
+     "centered": 2,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Barlow",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Barlow Condensed",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      19,
+      22,
+      26,
+      43,
+      88,
+      173,
+      240,
+      248
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Barlow",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.7
+     },
+     "measureChars": 66,
+     "max": {
+      "size": 248,
+      "vw": 17.2,
+      "font": "Barlow Condensed",
+      "text": "Noel"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.01,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#edebe6",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.16,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#39450e",
+       "top": 0,
+       "hsl": {
+        "h": 73,
+        "s": 0.66,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#edebe6",
+       "top": 900,
+       "hsl": {
+        "h": 43,
+        "s": 0.16,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#e0ded9",
+       "top": 2125,
+       "hsl": {
+        "h": 43,
+        "s": 0.1,
+        "l": 0.86
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#39450e",
+       "share": 0.52
+      },
+      {
+       "color": "#edebe6",
+       "share": 0.3
+      },
+      {
+       "color": "#4f582c",
+       "share": 0.11
+      },
+      {
+       "color": "#afb992",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#edebe6",
+      "hsl": {
+       "h": 43,
+       "s": 0.16,
+       "l": 0.92
+      },
+      "fg": "#39450e"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 1,
+     "inHero": 1,
+     "radius": 0,
+     "height": 55,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "See the evidence"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1318
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 4,
+     "fixed": false,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "barlow",
+     "barlow condensed"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 10397,
+    "margins": {
+     "left": 40,
+     "right": 63
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 24,
+      "media": 0,
+      "middle": 156,
+      "heading": {
+       "text": "Noel",
+       "size": 248,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 53,
+      "textLeft": 40,
+      "textRight": 53,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#proof.proof",
+      "tag": "section",
+      "top": 900,
+      "height": 1225,
+      "words": 54,
+      "media": 0,
+      "middle": 230,
+      "heading": {
+       "text": "45,000+",
+       "size": 173,
+       "tag": "dt"
+      },
+      "left": 40,
+      "right": 68,
+      "textLeft": 40,
+      "textRight": 68,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.section-heading.is-visible",
+      "tag": "div",
+      "top": 2269,
+      "height": 158,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Filter the evidence by domain. Every project remai",
+       "size": 26,
+       "tag": "p"
+      },
+      "left": 963,
+      "right": 72,
+      "textLeft": 963,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.project-list",
+      "tag": "div",
+      "top": 2678,
+      "height": 2142,
+      "words": 244,
+      "media": 0,
+      "middle": 205,
+      "heading": {
+       "text": "SIEM Log Monitoring Lab",
+       "size": 88,
+       "tag": "h3"
+      },
+      "left": 96,
+      "right": 168,
+      "textLeft": 96,
+      "textRight": 168,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#profile.profile",
+      "tag": "section",
+      "top": 4964,
+      "height": 1039,
+      "words": 77,
+      "media": 1,
+      "middle": 253,
+      "heading": {
+       "text": "Engineering-led security",
+       "size": 88,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 111,
+      "textLeft": 40,
+      "textRight": 111,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.experience",
+      "tag": "section",
+      "top": 6003,
+      "height": 1036,
+      "words": 158,
+      "media": 0,
+      "middle": 120,
+      "heading": {
+       "text": "Experience",
+       "size": 88,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 63,
+      "textLeft": 40,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.section-heading.is-visible",
+      "tag": "div",
+      "top": 7182,
+      "height": 158,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Formal cybersecurity study backed by recognized se",
+       "size": 26,
+       "tag": "p"
+      },
+      "left": 963,
+      "right": 55,
+      "textLeft": 963,
+      "textRight": 55,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.education-list",
+      "tag": "div",
+      "top": 7456,
+      "height": 347,
+      "words": 31,
+      "media": 0,
+      "middle": 129,
+      "heading": {
+       "text": "MSc Cybersecurity",
+       "size": 88,
+       "tag": "h3"
+      },
+      "left": 92,
+      "right": 165,
+      "textLeft": 92,
+      "textRight": 165,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "ul.certification-list",
+      "tag": "ul",
+      "top": 7933,
+      "height": 821,
+      "words": 29,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Google Cybersecurity Professional Certificate",
+       "size": 88,
+       "tag": "li"
+      },
+      "left": 62,
+      "right": 118,
+      "textLeft": 62,
+      "textRight": 118,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact",
+      "tag": "section",
+      "top": 8898,
+      "height": 900,
+      "words": 20,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Let’s secure what matters",
+       "size": 173,
+       "tag": "h2"
+      },
+      "left": 341,
+      "right": 341,
+      "textLeft": 341,
+      "textRight": 341,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.footer",
+      "tag": "footer",
+      "top": 9798,
+      "height": 599,
+      "words": 19,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Noel Abraham",
+       "size": 240,
+       "tag": "p"
+      },
+      "left": 40,
+      "right": 231,
+      "textLeft": 40,
+      "textRight": 231,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 1924,
+      "height": 328
+     },
+     {
+      "top": 4764,
+      "height": 404
+     },
+     {
+      "top": 5788,
+      "height": 360
+     },
+     {
+      "top": 6864,
+      "height": 304
+     },
+     {
+      "top": 8748,
+      "height": 272
+     }
+    ],
+    "h1s": [
+     {
+      "text": "NOEL ABRAHAM",
+      "size": 248,
+      "top": 305,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 92,
+      "n": 13
+     },
+     {
+      "x": 40,
+      "n": 8
+     },
+     {
+      "x": 332,
+      "n": 4
+     },
+     {
+      "x": 818,
+      "n": 4
+     },
+     {
+      "x": 963,
+      "n": 4
+     },
+     {
+      "x": 679,
+      "n": 2
+     },
+     {
+      "x": 780,
+      "n": 1
+     },
+     {
+      "x": 974,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 37,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.27,
+    "voidBox": {
+     "x": 480,
+     "y": 120,
+     "w": 960,
+     "h": 360
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #edebe6, section #edebe6, button #edebe6).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream."
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 1 picture(s) on the page (1 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 40px on the left, 63px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "A 404px stretch at 4764px holds nothing.",
+   "fix": "Check that it is a deliberate rest (once per page at most); otherwise close it to the normal section gap."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/no-project-images-desktop-final/desktop-fold.jpg",
+   "pages": [
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/no-project-images-desktop-final/desktop-page-01.jpg",
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/no-project-images-desktop-final/desktop-page-02.jpg",
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/no-project-images-desktop-final/desktop-page-03.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

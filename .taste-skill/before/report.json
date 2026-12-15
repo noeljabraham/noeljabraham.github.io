@@ -1,0 +1,2672 @@
+{
+ "url": "http://127.0.0.1:5173/",
+ "at": "2026-10-27T10:59:06.571Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.47,
+    0.27,
+    0.21,
+    0.23,
+    0.32,
+    0.18,
+    0.17,
+    0.21
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7155,
+     "screens": 8,
+     "words": 637,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "retro-img.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "chars": 68,
+     "lines": 5,
+     "size": 110.9,
+     "vw": 7.7,
+     "font": "Inter",
+     "weight": 500,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.58,
+     "top": 300,
+     "mixedFonts": [
+      "Inter",
+      "Georgia italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "lines": 5,
+     "size": 110.9,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "words": 9,
+      "chars": 68,
+      "lines": 5,
+      "size": 110.9,
+      "vw": 7.7,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 300,
+      "mixedFonts": [
+       "Inter",
+       "Georgia italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I combine hands-on security operations with the engineering experience to fix what I find.",
+      "words": 14,
+      "chars": 90,
+      "lines": 5,
+      "size": 64.8,
+      "vw": 4.5,
+      "font": "Inter",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 1349,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "SIEM Log Monitoring Lab",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 3056,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Self-Hosted Mesh VPN Exit Node",
+      "words": 5,
+      "chars": 30,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 3374,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Cloud Security Compliance Dashboard",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 3691,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "LearnCyber",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 4066,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "GAIL India Fleet App",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 4357,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Agartala Property Tax Platform",
+      "words": 4,
+      "chars": 30,
+      "lines": 1,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.61,
+      "top": 4674,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's secure what matters.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 115.2,
+      "vw": 8,
+      "font": "Georgia",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.63,
+      "top": 6524,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 5,
+     "over2Lines": 1,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 1
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.93,
+       "mono": false
+      },
+      {
+       "family": "ui-monospace",
+       "share": 0.06,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      24,
+      58,
+      65,
+      111,
+      115
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.8
+     },
+     "measureChars": 53,
+     "max": {
+      "size": 115.2,
+      "vw": 8,
+      "font": "Georgia",
+      "text": "Let's secure what matters."
+     },
+     "monoShare": 0.06,
+     "monoProseShare": 0.06,
+     "monoFamilies": [
+      "ui-monospace"
+     ],
+     "monoSamples": [
+      "Noel J Abraham · Cybersecurity professio",
+      "01",
+      "02",
+      "03",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "microLabels": 19,
+     "microLabelShare": 0.073,
+     "microSamples": [
+      "Cybersecurity professional · Dubai, UAE",
+      "About",
+      "Experience",
+      "Selected work",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "upperShare": 0.09,
+     "centerShare": 0.02,
+     "smallText": 27
+    },
+    "eyebrows": [
+     {
+      "text": "Cybersecurity professional · Dubai, UAE",
+      "above": "I secure digital systems through defensi",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 253
+     },
+     {
+      "text": "Threat detection and investigation",
+      "above": "SIEM Log Monitoring Lab",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3030
+     },
+     {
+      "text": "Network security infrastructure",
+      "above": "Self-Hosted Mesh VPN Exit Node",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3347
+     },
+     {
+      "text": "Multi-cloud security posture",
+      "above": "Cloud Security Compliance Dashboard",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3664
+     },
+     {
+      "text": "Cybersecurity learning platform",
+      "above": "LearnCyber",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4039
+     },
+     {
+      "text": "Secure government fleet operations",
+      "above": "GAIL India Fleet App",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4331
+     },
+     {
+      "text": "Secure offline-first e-governance",
+      "above": "Agartala Property Tax Platform",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4648
+     },
+     {
+      "text": "Building a stronger security team?",
+      "above": "Let's secure what matters.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 6477
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1242
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 2035
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 2880
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 3030
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 3347
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 3664
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 4039
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 4331
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 4648
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 5205
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 5816
+     }
+    ],
+    "color": {
+     "bodyBg": "#10100f",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.03,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#9b9b95",
+       "share": 0.81
+      },
+      {
+       "color": "#f1eee9",
+       "share": 0.16
+      },
+      {
+       "color": "#d9ff56",
+       "share": 0.02
+      },
+      {
+       "color": "#10120d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#d9ff56",
+      "hsl": {
+       "h": 73,
+       "s": 1,
+       "l": 0.67
+      },
+      "fg": "#10120d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 0,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 33,
+     "hairlineSamples": [
+      "header.site-header 1440px",
+      "div.hero-note 280px",
+      "section#about.section.shell 1180px",
+      "ul.skills 424px",
+      "section#experience.section.shell 1180px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1100
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7155,
+    "margins": {
+     "left": 130,
+     "right": 130
+    },
+    "sections": [
+     {
+      "sel": "section.hero.shell",
+      "tag": "section",
+      "top": 73,
+      "height": 1027,
+      "words": 60,
+      "media": 1,
+      "middle": 121,
+      "heading": {
+       "text": "I secure digital systems through",
+       "size": 111,
+       "tag": "h1"
+      },
+      "left": 130,
+      "right": 130,
+      "textLeft": 130,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.section.shell",
+      "tag": "section",
+      "top": 1100,
+      "height": 793,
+      "words": 110,
+      "media": 0,
+      "middle": 148,
+      "heading": {
+       "text": "I combine hands-on security operations with the en",
+       "size": 65,
+       "tag": "p"
+      },
+      "left": 130,
+      "right": 142,
+      "textLeft": 130,
+      "textRight": 142,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.section.shell",
+      "tag": "section",
+      "top": 1893,
+      "height": 845,
+      "words": 147,
+      "media": 0,
+      "middle": 103,
+      "heading": {
+       "text": "Software Development Engineer",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 130,
+      "right": 152,
+      "textLeft": 130,
+      "textRight": 152,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.section.shell",
+      "tag": "section",
+      "top": 2738,
+      "height": 2325,
+      "words": 259,
+      "media": 0,
+      "middle": 155,
+      "heading": {
+       "text": "SIEM Log Monitoring Lab",
+       "size": 58,
+       "tag": "h3"
+      },
+      "left": 130,
+      "right": 130,
+      "textLeft": 130,
+      "textRight": 130,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#education.section.shell",
+      "tag": "section",
+      "top": 5063,
+      "height": 611,
+      "words": 61,
+      "media": 0,
+      "middle": 119,
+      "heading": {
+       "text": "MSc Cybersecurity and Emerging Threats",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 130,
+      "right": 149,
+      "textLeft": 130,
+      "textRight": 149,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#certifications.section.shell",
+      "tag": "section",
+      "top": 5674,
+      "height": 602,
+      "words": 31,
+      "media": 0,
+      "middle": 244,
+      "heading": {
+       "text": "Certifications",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 130,
+      "right": 431,
+      "textLeft": 130,
+      "textRight": 431,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact.shell",
+      "tag": "section",
+      "top": 6276,
+      "height": 803,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Let's secure what matters.",
+       "size": 115,
+       "tag": "h2"
+      },
+      "left": 343,
+      "right": 343,
+      "textLeft": 343,
+      "textRight": 343,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "size": 111,
+      "top": 300,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 242,
+      "n": 12
+     },
+     {
+      "x": 352,
+      "n": 6
+     },
+     {
+      "x": 130,
+      "n": 4
+     },
+     {
+      "x": 886,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 24,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.13,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 1440,
+     "h": 120
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.39,
+    0.31,
+    0.26,
+    0.36,
+    0.27,
+    0.16,
+    0.36
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6720,
+     "screens": 6.6,
+     "words": 637,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "retro-img.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "chars": 68,
+     "lines": 3,
+     "size": 59.1,
+     "vw": 7.7,
+     "font": "Inter",
+     "weight": 500,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 228,
+     "mixedFonts": [
+      "Inter",
+      "Georgia italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "lines": 3,
+     "size": 59.1,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "words": 9,
+      "chars": 68,
+      "lines": 3,
+      "size": 59.1,
+      "vw": 7.7,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 228,
+      "mixedFonts": [
+       "Inter",
+       "Georgia italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I combine hands-on security operations with the engineering experience to fix what I find.",
+      "words": 14,
+      "chars": 90,
+      "lines": 2,
+      "size": 35.2,
+      "vw": 4.6,
+      "font": "Inter",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1312,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "SIEM Log Monitoring Lab",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 3090,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Self-Hosted Mesh VPN Exit Node",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 3433,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Cloud Security Compliance Dashboard",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 3782,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "LearnCyber",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 4131,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "GAIL India Fleet App",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 4448,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Agartala Property Tax Platform",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 4766,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's secure what matters.",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Georgia",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6346,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 1
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.93,
+       "mono": false
+      },
+      {
+       "family": "ui-monospace",
+       "share": 0.06,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      32,
+      35,
+      59,
+      61
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.8
+     },
+     "measureChars": 88,
+     "max": {
+      "size": 61.4,
+      "vw": 8,
+      "font": "Georgia",
+      "text": "Let's secure what matters."
+     },
+     "monoShare": 0.06,
+     "monoProseShare": 0.06,
+     "monoFamilies": [
+      "ui-monospace"
+     ],
+     "monoSamples": [
+      "Noel J Abraham · Cybersecurity professio",
+      "01",
+      "02",
+      "03",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "microLabels": 19,
+     "microLabelShare": 0.073,
+     "microSamples": [
+      "Cybersecurity professional · Dubai, UAE",
+      "About",
+      "Experience",
+      "Selected work",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "upperShare": 0.09,
+     "centerShare": 0.02,
+     "smallText": 27
+    },
+    "eyebrows": [
+     {
+      "text": "Cybersecurity professional · Dubai, UAE",
+      "above": "I secure digital systems through defensi",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 181
+     },
+     {
+      "text": "About",
+      "above": "I combine hands-on security operations w",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 1238
+     },
+     {
+      "text": "Threat detection and investigation",
+      "above": "SIEM Log Monitoring Lab",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3064
+     },
+     {
+      "text": "Network security infrastructure",
+      "above": "Self-Hosted Mesh VPN Exit Node",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3406
+     },
+     {
+      "text": "Multi-cloud security posture",
+      "above": "Cloud Security Compliance Dashboard",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3756
+     },
+     {
+      "text": "Cybersecurity learning platform",
+      "above": "LearnCyber",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4105
+     },
+     {
+      "text": "Secure government fleet operations",
+      "above": "GAIL India Fleet App",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4422
+     },
+     {
+      "text": "Secure offline-first e-governance",
+      "above": "Agartala Property Tax Platform",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4739
+     },
+     {
+      "text": "Building a stronger security team?",
+      "above": "Let's secure what matters.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 6299
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1239
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 1944
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 2948
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 3064
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 3406
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 3756
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 4105
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 4422
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 4739
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 5208
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 5817
+     }
+    ],
+    "color": {
+     "bodyBg": "#10100f",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.03,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#9b9b95",
+       "share": 0.81
+      },
+      {
+       "color": "#f1eee9",
+       "share": 0.16
+      },
+      {
+       "color": "#d9ff56",
+       "share": 0.02
+      },
+      {
+       "color": "#10120d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#d9ff56",
+      "hsl": {
+       "h": 73,
+       "s": 1,
+       "l": 0.67
+      },
+      "fg": "#10120d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Explore security work ↘",
+      "Get in touch"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 39,
+     "hairlineSamples": [
+      "header.site-header 768px",
+      "div.hero-note 360px",
+      "section#about.section.shell 704px",
+      "ul.skills 704px",
+      "li 352px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.12
+     }
+    ],
+    "nav": {
+     "links": 5,
+     "fixed": true,
+     "height": 73,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6720,
+    "margins": {
+     "left": 32,
+     "right": 32
+    },
+    "sections": [
+     {
+      "sel": "section.hero.shell",
+      "tag": "section",
+      "top": 73,
+      "height": 1084,
+      "words": 60,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "I secure digital systems through",
+       "size": 59,
+       "tag": "h1"
+      },
+      "left": 32,
+      "right": 111,
+      "textLeft": 32,
+      "textRight": 111,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.section.shell",
+      "tag": "section",
+      "top": 1157,
+      "height": 705,
+      "words": 110,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "I combine hands-on security operations with the en",
+       "size": 35,
+       "tag": "p"
+      },
+      "left": 32,
+      "right": 39,
+      "textLeft": 32,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.section.shell",
+      "tag": "section",
+      "top": 1862,
+      "height": 1004,
+      "words": 147,
+      "media": 0,
+      "middle": 33,
+      "heading": {
+       "text": "Software Development Engineer",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 62,
+      "textLeft": 32,
+      "textRight": 62,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.section.shell",
+      "tag": "section",
+      "top": 2866,
+      "height": 2260,
+      "words": 259,
+      "media": 0,
+      "middle": 110,
+      "heading": {
+       "text": "SIEM Log Monitoring Lab",
+       "size": 32,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#education.section.shell",
+      "tag": "section",
+      "top": 5126,
+      "height": 609,
+      "words": 61,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "MSc Cybersecurity and Emerging Threats",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 59,
+      "textLeft": 32,
+      "textRight": 59,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#certifications.section.shell",
+      "tag": "section",
+      "top": 5735,
+      "height": 448,
+      "words": 31,
+      "media": 0,
+      "middle": 6,
+      "heading": {
+       "text": "Certifications",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 95,
+      "textLeft": 32,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact.shell",
+      "tag": "section",
+      "top": 6183,
+      "height": 461,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Let's secure what matters.",
+       "size": 61,
+       "tag": "h2"
+      },
+      "left": 79,
+      "right": 79,
+      "textLeft": 79,
+      "textRight": 79,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "size": 59,
+      "top": 228,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 144,
+      "n": 12
+     },
+     {
+      "x": 32,
+      "n": 6
+     },
+     {
+      "x": 214,
+      "n": 6
+     }
+    ],
+    "leftBlocks": 24,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.51,
+    0.53,
+    0.43,
+    0.5,
+    0.34,
+    0.46,
+    0.53,
+    0.37,
+    0.24,
+    0.37
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 8153,
+     "screens": 9.7,
+     "words": 635,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 1,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "retro-img.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "chars": 68,
+     "lines": 6,
+     "size": 58.5,
+     "vw": 15,
+     "font": "Inter",
+     "weight": 500,
+     "tracking": -0.065,
+     "leading": 0.94,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.91,
+     "top": 200,
+     "mixedFonts": [
+      "Inter",
+      "Georgia italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "I secure digital systems through defensive engineering and analysis.",
+     "words": 9,
+     "lines": 6,
+     "size": 58.5,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "words": 9,
+      "chars": 68,
+      "lines": 6,
+      "size": 58.5,
+      "vw": 15,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.065,
+      "leading": 0.94,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 200,
+      "mixedFonts": [
+       "Inter",
+       "Georgia italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "I combine hands-on security operations with the engineering experience to fix what I find.",
+      "words": 14,
+      "chars": 90,
+      "lines": 5,
+      "size": 35.2,
+      "vw": 9,
+      "font": "Inter",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 1522,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "SIEM Log Monitoring Lab",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 3827,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Self-Hosted Mesh VPN Exit Node",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 4245,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Cloud Security Compliance Dashboard",
+      "words": 4,
+      "chars": 35,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 4695,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "LearnCyber",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 5119,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "GAIL India Fleet App",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 5512,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Agartala Property Tax Platform",
+      "words": 4,
+      "chars": 30,
+      "lines": 2,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 500,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 5904,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Let's secure what matters.",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Georgia",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.91,
+      "top": 7762,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 6,
+     "over2Lines": 1,
+     "statements": 1,
+     "centered": 1,
+     "medianWords": 4,
+     "mixedFontHeadings": 1
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.93,
+       "mono": false
+      },
+      {
+       "family": "ui-monospace",
+       "share": 0.06,
+       "mono": false
+      },
+      {
+       "family": "Georgia",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 3,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      32,
+      35,
+      48,
+      59
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.8
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 58.5,
+      "vw": 15,
+      "font": "Inter",
+      "text": "I secure digital systems through"
+     },
+     "monoShare": 0.06,
+     "monoProseShare": 0.06,
+     "monoFamilies": [
+      "ui-monospace"
+     ],
+     "monoSamples": [
+      "Noel J Abraham · Cybersecurity professio",
+      "01",
+      "02",
+      "03",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "microLabels": 19,
+     "microLabelShare": 0.073,
+     "microSamples": [
+      "Cybersecurity professional · Dubai, UAE",
+      "About",
+      "Experience",
+      "Selected work",
+      "01",
+      "Threat detection and investigation"
+     ],
+     "upperShare": 0.09,
+     "centerShare": 0.02,
+     "smallText": 27
+    },
+    "eyebrows": [
+     {
+      "text": "Cybersecurity professional · Dubai, UAE",
+      "above": "I secure digital systems through defensi",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 153
+     },
+     {
+      "text": "About",
+      "above": "I combine hands-on security operations w",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 1458
+     },
+     {
+      "text": "Threat detection and investigation",
+      "above": "SIEM Log Monitoring Lab",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 3801
+     },
+     {
+      "text": "Network security infrastructure",
+      "above": "Self-Hosted Mesh VPN Exit Node",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4219
+     },
+     {
+      "text": "Multi-cloud security posture",
+      "above": "Cloud Security Compliance Dashboard",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 4668
+     },
+     {
+      "text": "Cybersecurity learning platform",
+      "above": "LearnCyber",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 5093
+     },
+     {
+      "text": "Secure government fleet operations",
+      "above": "GAIL India Fleet App",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 5485
+     },
+     {
+      "text": "Secure offline-first e-governance",
+      "above": "Agartala Property Tax Platform",
+      "upper": true,
+      "tracked": true,
+      "mono": true,
+      "pill": false,
+      "size": 11.5,
+      "top": 5878
+     },
+     {
+      "text": "Building a stronger security team?",
+      "above": "Let's secure what matters.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 7715
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 1459
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 2508
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 3662
+     },
+     {
+      "text": "01",
+      "size": 11.5,
+      "top": 3768
+     },
+     {
+      "text": "02",
+      "size": 11.5,
+      "top": 4187
+     },
+     {
+      "text": "03",
+      "size": 11.5,
+      "top": 4636
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 5060
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 5453
+     },
+     {
+      "text": "06",
+      "size": 11.5,
+      "top": 5845
+     },
+     {
+      "text": "04",
+      "size": 11.5,
+      "top": 6389
+     },
+     {
+      "text": "05",
+      "size": 11.5,
+      "top": 7046
+     }
+    ],
+    "color": {
+     "bodyBg": "#10100f",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.03,
+      "l": 0.06
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#9b9b95",
+       "share": 0.81
+      },
+      {
+       "color": "#f1eee9",
+       "share": 0.16
+      },
+      {
+       "color": "#d9ff56",
+       "share": 0.02
+      },
+      {
+       "color": "#10120d",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#d9ff56",
+      "hsl": {
+       "h": 73,
+       "s": 1,
+       "l": 0.67
+      },
+      "fg": "#10120d"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 2,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Explore security work ↘",
+      "Get in touch"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 39,
+     "hairlineSamples": [
+      "header.site-header 390px",
+      "div.hero-note 354px",
+      "section#about.section.shell 354px",
+      "ul.skills 354px",
+      "li 354px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "inter"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 8153,
+    "margins": {
+     "left": 18,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.hero.shell",
+      "tag": "section",
+      "top": 65,
+      "height": 1312,
+      "words": 60,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "I secure digital systems through",
+       "size": 59,
+       "tag": "h1"
+      },
+      "left": 18,
+      "right": 25,
+      "textLeft": 18,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#about.section.shell",
+      "tag": "section",
+      "top": 1377,
+      "height": 1049,
+      "words": 110,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "I combine hands-on security operations with the en",
+       "size": 35,
+       "tag": "p"
+      },
+      "left": 18,
+      "right": 26,
+      "textLeft": 18,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#experience.section.shell",
+      "tag": "section",
+      "top": 2426,
+      "height": 1155,
+      "words": 147,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Software Development Engineer",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 20,
+      "textLeft": 18,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#work.section.shell",
+      "tag": "section",
+      "top": 3580,
+      "height": 2727,
+      "words": 259,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "SIEM Log Monitoring Lab",
+       "size": 32,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#education.section.shell",
+      "tag": "section",
+      "top": 6307,
+      "height": 657,
+      "words": 61,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "MSc Cybersecurity and Emerging Threats",
+       "size": 16,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 41,
+      "textLeft": 18,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#certifications.section.shell",
+      "tag": "section",
+      "top": 6964,
+      "height": 650,
+      "words": 31,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Certifications",
+       "size": 12,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 26,
+      "textLeft": 18,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.contact.shell",
+      "tag": "section",
+      "top": 7614,
+      "height": 462,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Let's secure what matters.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "I secure digital systems through defensive engineering and analysis.",
+      "size": 59,
+      "top": 200,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 18,
+      "n": 24
+     }
+    ],
+    "leftBlocks": 24,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"I secure digital systems through defensive engin\" → 5 lines (9 words, 110.9px); \"I combine hands-on security operations with the \" → 5 lines (14 words, 64.8px, a paragraph set above 36px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "1 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "8 eyebrow/kicker label(s) above headings: \"Cybersecurity professional · Dubai, UAE\" above \"I secure digital systems through defensi\"; \"Threat detection and investigation\" above \"SIEM Log Monitoring Lab\"; \"Network security infrastructure\" above \"Self-Hosted Mesh VPN Exit Node\"; \"Multi-cloud security posture\" above \"Cloud Security Compliance Dashboard\"; \"Cybersecurity learning platform\" above \"LearnCyber\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "mono",
+   "width": 1440,
+   "message": "Monospace type outside code: ui-monospace — e.g. \"Noel J Abraham · Cybersecurity professio\", \"01\", \"02\", \"03\"",
+   "fix": "Set it in the text face. Monospace is for literal code inside <pre>/<code> only.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01\", \"02\", \"03\", \"01\", \"02\", \"03\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "19 tiny uppercase letter-spaced labels (e.g. \"Cybersecurity professional · Dubai, UAE\", \"About\", \"Experience\", \"Selected work\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "33 thin rule(s)/divider line(s): header.site-header 1440px | div.hero-note 280px | section#about.section.shell 1180px | ul.skills 424px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "1 box(es) drawn with a 1px outline.",
+   "fix": "Prefer a filled surface or no box.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (text #f1eee9).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "13 different font sizes (10, 11, 12, 13, 14, 15, 16, 19, 24, 58, 65, 111, 115).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (6.8:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "first-action",
+   "width": 1440,
+   "message": "No visible button in the first screen.",
+   "fix": "Give the one primary action a real button in the first screen (a filled or solid-bordered control, 44px or taller), not only a link in the navigation."
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 1 picture(s) on the page (1 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "27 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "dev-server",
+   "width": 1440,
+   "message": "This page is served by a development server (Vite, webpack or Next in dev mode).",
+   "fix": "Run the last gate on the production build too (vite build && vite preview, next build && next start, or the built index.html): minifiers and bundlers change the CSS a visitor receives.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "empty-screens",
+   "width": 1440,
+   "message": "2 of 8 desktop screens are almost empty ground (under 20% of the screen holds text, a picture or a colour field): screens 6, 7.",
+   "fix": "An empty screen is a rest only once per page. Elsewhere it means the section is underbuilt: set its content larger, give it the full information, put it on a colour field, or cut it."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"I secure digital systems through defensive engin\" → 3 lines (9 words, 59.1px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"I secure digital systems through defensive engin\" → 6 lines (9 words, 58.5px); \"I combine hands-on security operations with the \" → 5 lines (14 words, 35.2px, a paragraph set above 24px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/desktop-fold.jpg",
+   "pages": [
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/desktop-page-01.jpg",
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/tablet-fold.jpg",
+   "pages": [
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/tablet-page-01.jpg",
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/mobile-fold.jpg",
+   "pages": [
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/mobile-page-01.jpg",
+    "/Users/noeljabraham/Desktop/learning/noeljabraham.github.io/.taste-skill/before/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
