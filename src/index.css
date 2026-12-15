@@ -222,7 +222,7 @@ p { text-wrap: pretty; }
 
 .contact h2 { max-width: 10ch; font-family: var(--font-display); font-size: clamp(5rem, 12vw, 12rem); font-weight: 700; letter-spacing: -0.04em; line-height: 0.8; }
 .contact > p { max-width: 42ch; margin-top: 40px; font-size: var(--step-lead); }
-.contact-email { margin-top: 56px; font-size: clamp(1.4rem, 3vw, 3rem); font-weight: 500; overflow-wrap: anywhere; }
+.contact-email { width: 100%; max-width: 1100px; margin-top: 56px; font-size: clamp(1.1rem, 4.5vw, 3rem); font-weight: 500; line-height: 1.2; text-align: center; overflow-wrap: anywhere; }
 .contact-links { display: flex; gap: 28px; margin-top: 36px; }
 
 .footer {
